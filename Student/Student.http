@@ -1,0 +1,32 @@
+@Student_HostAddress = http://localhost:5143
+
+### Inserir professor
+POST {{Student_HostAddress}}/api/teacher
+Content-Type: application/json
+
+{
+  "name": "Ana Silva",
+  "eMail": "ana.silva@example.com",
+  "urlLattes": "https://lattes.cnpq.br/0000000000000000",
+  "dataAdmissao": "2024-02-01T00:00:00"
+}
+
+### Listar todos
+GET {{Student_HostAddress}}/api/teacher
+
+### Buscar por ID
+GET {{Student_HostAddress}}/api/teacher/1
+
+### Atualizar
+PUT {{Student_HostAddress}}/api/teacher/1
+Content-Type: application/json
+
+{
+  "name": "Ana Silva Santos",
+  "eMail": "ana.santos@example.com",
+  "urlLattes": "https://lattes.cnpq.br/0000000000000000",
+  "dataAdmissao": "2024-02-01T00:00:00"
+}
+
+### Remover
+DELETE {{Student_HostAddress}}/api/teacher/1
